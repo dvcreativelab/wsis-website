@@ -67,15 +67,10 @@
       "headline": "Adaptive Sailing",
       "body": "Our adaptive sailing program gives people with disabilities the opportunity to learn to sail in adaptive sailboats with experienced support and safety at the center of every experience.",
       "getting_started_headline": "Getting Started",
-      "getting_started_body": "Adaptive sailors begin by applying through the Challenged Athletes Foundation (CAF).\n\nOnce approved, your annual Lake Washington Sailing Club membership is covered by CAF.\n\nTo participate, sailors must:",
-      "requirements": [
-        "Be able to transfer safely from the dock into the sailboat or be comfortable with an assisted transfer using our transfer equipment.",
-        "Bring a support person who is willing to learn how to rig and de-rig the sailboat and provide an extra set of hands when needed."
-      ],
-      "closing": "Once you're a member, you'll have access to Adaptive Sailing Clinics held throughout the year on Mondays and Wednesdays, as well as access to Lake Washington Sailing Club.",
-      "cta": { "text": "Apply Through CAF", "href": "https://www.challengedathletes.org" },
-      "video_drive_id": ""
-    },
+           "getting_started_body": "We are here to help adaptive sailors with their first sail and beyond. Get in touch so we can understand your needs and where you may need support.",
+      "requirements": [],
+      "closing": "",
+      "cta": { "text": "Contact Us", "href": "contact.html" },
 
     "access": {
       "headline": "Want to Learn How to Sail?",
