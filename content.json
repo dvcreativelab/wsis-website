@@ -67,10 +67,12 @@
       "headline": "Adaptive Sailing",
       "body": "Our adaptive sailing program gives people with disabilities the opportunity to learn to sail in adaptive sailboats with experienced support and safety at the center of every experience.",
       "getting_started_headline": "Getting Started",
-           "getting_started_body": "We are here to help adaptive sailors with their first sail and beyond. Get in touch so we can understand your needs and where you may need support.",
+      "getting_started_body": "We are here to help adaptive sailors with their first sail and beyond. Get in touch so we can understand your needs and where you may need support.",
       "requirements": [],
       "closing": "",
       "cta": { "text": "Contact Us", "href": "contact.html" },
+      "video_drive_id": "1CSgwCvKzg3g_c9xkEp8ZfWkimyUsF7et"
+    },
 
     "access": {
       "headline": "Want to Learn How to Sail?",
