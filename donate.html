@@ -73,6 +73,13 @@ function gtag(){dataLayer.push(arguments);}
   </div>
 </section>
 
+<section class="on-white" id="donate-sponsors" style="border-top:1px solid rgba(22,35,43,0.1);" hidden>
+  <div class="container" style="text-align:center;">
+    <h3 id="donate-sponsors-headline" style="text-transform:uppercase; font-family:var(--font-display);">Our Sponsors</h3>
+    <div class="sponsor-grid" id="donate-sponsors-grid"></div>
+  </div>
+</section>
+
 <section class="section-dark">
   <div class="container">
     <h2 id="donate-closing-headline"></h2>
@@ -114,5 +121,19 @@ function gtag(){dataLayer.push(arguments);}
 
 <script src="script.js?v=29"></script>
 <script src="cookie-consent.js?v=6"></script>
+<script>
+  // Donate page sponsor row: uses the same sponsor list as the Sponsor page,
+  // so adding or removing a sponsor there updates both pages.
+  fetch('content.json', { cache: 'no-store' }).then(r => r.json()).then(content => {
+    const sponsors = content.sponsor && content.sponsor.sponsors;
+    if (!sponsors || !sponsors.list || !sponsors.list.length) return;
+    if (sponsors.headline) document.getElementById('donate-sponsors-headline').textContent = sponsors.headline;
+    document.getElementById('donate-sponsors-grid').innerHTML = sponsors.list.map(s => s.logo
+      ? `<img src="${s.logo}" alt="${s.name}" class="sponsor-logo">`
+      : `<div class="sponsor-wordmark">${s.name}</div>`
+    ).join('');
+    document.getElementById('donate-sponsors').hidden = false;
+  }).catch(() => {});
+</script>
 </body>
 </html>
